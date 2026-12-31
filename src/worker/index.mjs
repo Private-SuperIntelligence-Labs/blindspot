@@ -115,7 +115,7 @@ export default {
     const url = new URL(request.url);
     const { pathname } = url;
     const siteUrl = (env.SITE_URL || url.origin).replace(/\/$/, "");
-    const githubUrl = env.GITHUB_URL || "https://github.com/OperatingSystem-1/blindspot";
+    const githubUrl = env.GITHUB_URL || "https://github.com/Private-SuperIntelligence-Labs/blindspot";
 
     if (request.method === "OPTIONS") {
       return new Response(null, { status: 204, headers: CORS_HEADERS });

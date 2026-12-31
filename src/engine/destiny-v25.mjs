@@ -2,7 +2,7 @@
  * Destiny World Model v2.5 Hybrid Inference Engine (Pure ESM, Zero Dependencies).
  *
  * Runs identically in Node.js (stdio MCP) and Cloudflare Workers (remote HTTP MCP).
- * Ported directly from OperatingSystem-1/destiny-onion-risk-trial/scripts/destiny_v25_engine.py:
+ * Ported directly from Private-SuperIntelligence-Labs/destiny-onion-risk-trial/scripts/destiny_v25_engine.py:
  *   1. Hierarchical Empirical-Bayes Beta-Binomial pooling across all 7 risk layers
  *      (exact marginal log-likelihood maximization for pooled mu_0 and concentration kappa).
  *   2. Common Random Numbers (CRN) paired Monte Carlo rollouts across candidate strategy paths
